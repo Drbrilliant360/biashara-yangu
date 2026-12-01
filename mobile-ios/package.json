@@ -11,7 +11,7 @@
     "run:sim": "npm run sync && cap run ios"
   },
   "dependencies": {
-    "@capacitor/app": "^7.1.2",
+    "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^7.6.10",
     "@capacitor/filesystem": "^7.1.9",
     "@capacitor/ios": "^8.6.2",
